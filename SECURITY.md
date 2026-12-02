@@ -23,4 +23,9 @@ as soon as possible, with no fixed response time.
 ## Supported versions
 
 Only the latest commit on `main` is supported. There are no tagged releases
-yet.
+yet. To stay on a commit you have reviewed, pin the marketplace to it when you
+add it (Claude Code v2.1.324 or later):
+
+```
+claude plugin marketplace add sachnelson/unblock#
+```
