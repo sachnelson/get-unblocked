@@ -1,4 +1,4 @@
-# /unblock
+# Get Unblocked
 
 Twelve skills for getting unstuck on an everyday problem: work, a project, a
 decision, a habit, a relationship.
@@ -57,7 +57,7 @@ From a shell:
 
 ```
 claude plugin marketplace add sachnelson/unblock
-claude plugin install unblock@sachnelson-unblock
+claude plugin install get-unblocked@sachnelson-unblock
 ```
 
 That follows `main`. To stay on a commit that has been reviewed, pin the
