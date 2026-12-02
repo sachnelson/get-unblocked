@@ -11,3 +11,5 @@ people who install this plugin, so it needs a close review.
 - [ ] Adds no hidden or invisible characters
 - [ ] Keeps the "This is not therapy" house rule, crisis wording included, in every skill it touches
 - [ ] Bumps `version` in `.claude-plugin/plugin.json` if the skills change
+- [ ] If the skills change: after this merges, update the pinned SHA in
+      `README.md` and `SECURITY.md` to the merged commit, in a separate commit
