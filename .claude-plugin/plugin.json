@@ -1,7 +1,7 @@
 {
   "name": "get-unblocked",
   "displayName": "Get Unblocked",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Twelve plain-language skills for getting unstuck on an everyday problem. Find the real problem, pick one way to work on it, and leave with one step and someone to tell.",
   "author": { "name": "Sacha Nelson" },
   "keywords": ["coaching", "productivity", "procrastination", "habits", "decision-making", "planning", "goals", "self-reflection"],

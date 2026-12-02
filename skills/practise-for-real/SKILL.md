@@ -37,17 +37,18 @@ practise, the worries step 3 turned up, and the change they chose.
 
 ## The idea
 
-- A police officer drills taking a weapon off a partner, then handing it back.
-  On duty he takes a weapon off a suspect and hands it back.
-- Dogs trained on Soviet tanks ran toward Soviet tanks, not German ones.
-- A French student with good grades drilled verbs and translation but never
-  practised making sentences, and couldn't hold a conversation.
+- Someone learning to drive practises only in an empty car park. On a busy road
+  they freeze, because nothing in practice looked like traffic.
+- A speaker rehearses a talk by reading it silently. On stage, out loud, the
+  words don't come. They practised reading, not speaking.
+- A language learner aces every vocabulary test but has never ordered a coffee
+  in the language, and can't when the moment comes.
 
 Look at what is practised at the level of moves and thoughts, not the activity
-as a whole. Two students in the same maths class can practise different things.
-One copies the steps and looks for reasons afterwards. The other guesses the
-next step, changes the numbers, tries the problem before it's solved, and looks
-for mistakes. Only the second builds a skill that carries over.
+as a whole. Two guitar learners play the same song. One follows the tab note by
+note. The other plays it slower, then in a new key, then hums the next bar
+before playing it. Only the second is building something that carries over to
+the next song.
 
 ## The steps
 
@@ -67,16 +68,14 @@ strengthen.
 
 ## Examples
 
-- Questions for the maths student: Am I actively thinking about the symbols?
-  Recalling related material? Guessing the next step? Looking at the structure,
-  not the particular numbers? Or waiting for the answer and agreeing afterwards?
-- Parkour: to climb walls better, climb many different walls. Squats make sense
-  only if raw strength is what holds you back, and then train strength as
-  strength.
-- Coding: practise algorithm problems to get better at algorithms. Build
-  websites to get better at building websites.
-- Warning sign: "do A because it will make you good at B." Sometimes true, often
-  wasted effort.
+- Questions for the guitar learner: Am I listening, or only reading? Could I
+  play this without the tab? Do I know what comes next before I play it?
+- Cooking: to get better at weeknight dinners, cook from what's already in the
+  fridge, not only from recipes that need a full shopping trip.
+- Interviews: practise answering out loud, to a person, with questions you
+  haven't seen. Reading model answers is a different skill.
+- Warning sign: "I'll do X because it will make me good at Y." Check whether X
+  looks anything like Y.
 
 ## Limits
 

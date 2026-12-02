@@ -62,11 +62,11 @@ that is probably worth doing.
 
 **3. Break it into parts.** Go through what doing it is actually like, piece by
 piece, and rate each piece. Most will be fine.
-- Don't keep only the "sensible" ones. Write down odd feelings ("I'm not allowed
-  to change my car's oil") and look at them.
+- Don't keep only the "sensible" ones. Write down odd feelings ("cooking proper
+  meals is for other people") and look at them.
 - Include tiny hassles.
-- Be specific. "It's boring" or "it's hard" hides the detail. Better: "I don't
-  like blocking out the time, because then I'm locked in."
+- Be specific. "It's boring" or "it's hard" hides the detail. Better: "I dread
+  the first five minutes, when I don't know where to start."
 
 **4. Draw a map.** Put the activity, its steps, what you want from it, the good
 parts and the put-offs on paper, with arrows between them. Any style works.
@@ -80,25 +80,25 @@ remove-it test below. Add what turns up.
   really want.
 - If put-offs remain, go round again. Each fix is an experiment.
 
-## Example: the tree-climber
+## Example: the evening run
 
-Andrew Critch chose tree-climbing for exercise but kept avoiding it.
-- Danger (alone, branches breaking): climb "hard, not high," and practise
-  falling and catching.
-- Dirty clothes around new people: dark, stain-resistant jeans.
-- Sticky hands, found only by walking through it slowly in his mind and
-  confirmed by the remove-it test: ten minutes with his hands in mud, paying
-  attention to the feeling (3 out of 10, then 2). Then stepping back: dirty hands
-  don't matter to what he wants. The next day, tree sap, seen as a sign of
-  adventure. The discomfort mostly faded.
+Priya wants to run three evenings a week but keeps finding reasons not to.
+- The cold when she first steps outside: she lays out a warm top the night
+  before and starts with five minutes of brisk walking.
+- Running past neighbours on her own street: she starts at the park gate
+  instead.
+- The shower afterwards, found only by walking through the evening slowly in
+  her mind. Her bathroom is cold and the hot water takes ages. The remove-it
+  test confirmed it: with a warm bathroom waiting, she would go. Fix: a heater
+  on a timer that comes on at seven.
 
-Fixing the obvious put-offs isn't always enough. A slow walk-through can show
-smaller ones.
+The obvious put-offs weren't the whole story. The slow walk-through found the
+one that mattered most.
 
 ## Words used here
 
 - **Tiny hassle:** a small bit of friction that blocks something, such as not
-  flossing because the floss is in a drawer you rarely open.
+  going for a bike ride because the tyres need pumping first.
 - **Slow walk-through:** go through the activity in your mind, noticing what
   each moment is like.
 - **Remove-it test:** imagine the unpleasant part gone and nothing else changed.

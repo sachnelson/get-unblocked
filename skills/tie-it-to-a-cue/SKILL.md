@@ -57,10 +57,11 @@ written as one line: "When [cue], I [action]."
 notice the cue, do the action.
 
 Examples:
-- Eat better: when I grab the trolley handle, I ask "is this a healthy trip?"
-- Bring the book: when I drop my keys in the bowl, I pause and think "get the
-  book."
-- Show friends I care: when a friend comes to mind, I write down a gift idea.
+- Drink more water: when I sit down at my desk, I fill my glass first.
+- Stop scrolling in bed: when I plug my phone in at night, I put it across the
+  room.
+- Keep in touch: when I switch the kettle on, I send one message to someone I
+  haven't spoken to in a while.
 
 ## When it doesn't work
 

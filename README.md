@@ -93,5 +93,5 @@ this repository, not the methods it draws on.
 - **Crisis numbers.** They cover the United States only.
 - **Review.** The safety wording has not been reviewed by a mental health
   professional.
-- **Permission.** CFAR has not been asked whether it is happy for adaptations of
-  the CFAR Handbook to be published. No licence for the Handbook could be found.
+- **Permission.** The text and examples are our own, and the methods are
+  credited to CFAR. CFAR has not been asked about this project.

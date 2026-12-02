@@ -50,15 +50,16 @@ real effort into this first timer. If steps remain at the end, make them easy to
 finish and hard to get wrong.
 
 **3. If it isn't solved, list next actions for five minutes.** Each action takes
-five minutes or less: draft a quick email, do five minutes of reading.
+five minutes or less: look up one phone number, clear one shelf, write the
+first line.
 
 **4. Do the best one for five minutes,** so the list is under way and not just a
 list.
 
 ## Making a push work
 
-- Raise the stakes with a story: a big reward for solving it inside the timer,
-  or a last chance before your skills are frozen as they are.
+- Make it matter. Tell yourself this is the only five minutes you'll get on it
+  this week, and act like it.
 - Use everything you have: pen and paper, a computer if it doesn't distract you,
   other people.
 - Count all progress, including ruling out bad options.
@@ -68,47 +69,37 @@ list.
 
 Offer one:
 
-- What is different in the world where this is already solved?
-- How would you become someone for whom this isn't hard, or never comes up?
-- How would someone you admire solve this?
-- Why do you want this solved? What will it open up?
-- How did you feel during earlier attempts?
+- What would you try if you knew it couldn't go wrong?
+- What would you tell a friend who brought you this exact problem?
+- What's the part you've been stepping around?
+- What would "good enough" look like, instead of perfect?
+- What did the last attempt teach you?
 
 ## Prompts to try
 
 Each prompt is one five-minute push. Over time the person builds their own list.
 A starting set:
 
-**Understanding the problem**
-- Five terrible guesses at what's going on.
-- Problems like this I've solved before; five situations this reminds me of.
-- Three times I had this problem lately; three times I expected it and it didn't
-  come; three times it came when I didn't expect it.
-- Times I handled this well.
+**See it clearly**
+- Write the problem in one sentence. Then write it again a different way.
+- What would a stranger notice about this that I don't?
+- When does this problem not show up? What's different then?
 
-**Working through doubts**
-- Other ways to reach the same end; obstacles I know or suspect.
-- I reached the goal and it went badly. Why? (`test-the-plan`)
-- One push of a button reaches the goal. Do I hesitate? Why?
-- What's bad about getting better at this? What's good about things as they are?
-- Five minutes sitting with the unpleasant present: could I live with it
-  unsolved?
+**Check you want it**
+- What happens if I leave this alone for a month?
+- If it were solved tonight, what would I do tomorrow?
+- Imagine it's done and it went badly. What happened? (`test-the-plan`)
 
-**Finding answers**
-- Ten terrible ideas for the first step.
-- Times I felt like this before, and what got me out.
-- The smaller skills this needs, and how to get them.
-- Pick a time I handled this badly and rewrite it.
-- Five to ten "when this happens, I will do that" plans
-  (`tie-it-to-a-cue`).
+**Get moving**
+- The smallest possible version of the next step.
+- Ten bad first steps. Then pick the least bad one.
+- Who has already solved this, and what would I ask them?
+- Three "when this happens, I will do that" plans (`tie-it-to-a-cue`).
 
-**Shortcuts**
-- Why this old habit once helped and isn't needed now.
-- Why now is a good moment for a big change.
-- My future self, having succeeded, looking back and cheering me on.
-- Something I'm already good at, and how this is a version of it.
-- Five minutes on why solving this is useful.
-- Decide I'm simply not going to fail.
+**Change the angle**
+- What am I already good at that looks a bit like this?
+- What would make this easier, or even fun?
+- What would I do if I had half the time? Twice the time?
 
 ## How every session ends
 

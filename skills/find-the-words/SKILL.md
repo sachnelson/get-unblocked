@@ -40,8 +40,8 @@ stopped.
 
 ## Four words used here
 
-- **The feeling:** a signal in the body, such as a tight chest or butterflies,
-  that carries something the mind hasn't put into words yet.
+- **The feeling:** a signal in the body, such as a tight chest or a lump in the
+  throat, that carries something the mind hasn't put into words yet.
 - **The words:** a word, phrase or picture that captures the feeling. Good words
   fit: when you check them against the feeling, it agrees.
 - **The edge:** the line between what you already know and what you don't yet.
@@ -55,9 +55,9 @@ stopped.
 **1. Choose something.**
 - Something on your mind, something you haven't had time to take in, or
   something where an answer feels close.
-- Or set your worries aside one at a time and see what's left. Say, "Everything
-  in my life is fine right now," and notice what objects. Set that aside too.
-  Repeat until the sentence feels neutral.
+- Or clear some space first. Name each thing that's weighing on you and imagine
+  setting it down beside you, one at a time, until what's left feels calm. Then
+  notice which one asks for your attention.
 
 **2. Make room.**
 - Get comfortable. Discomfort pulls your attention away.
@@ -74,16 +74,17 @@ stopped.
 
 ## Tips
 
-- **Don't strain.** This is gentle, like turning a knob to sharpen a picture.
-  It is not hard concentration.
+- **Don't strain.** This is gentle, like letting your eyes adjust in a dark
+  room. It is not hard concentration.
 - **Stay on one thread.** Don't split your attention across several feelings.
 - **Keep coming back to the feeling.** If a story gets exciting, pause and
   return to the body.
 - **It isn't only the body.** A picture in your mind can also be the feeling.
 - **Say things out loud.** Say something slightly untrue and notice the
   difference, or ask aloud, "What does that mean?"
-- **Step back when it's too much.** Move from "I'm feeling rage" to "something
-  in me is feeling rage" to "I'm noticing that something in me is feeling rage."
+- **Step back when it's too much.** Put a little distance between you and the
+  feeling. Instead of "I'm furious," try "part of me is furious," then "I can
+  see part of me is furious."
 
 ## Take care
 
@@ -95,9 +96,10 @@ stopped.
 
 ## Example
 
-A conflict with a partner. The feeling was a tight chest. The first words,
-"we've been fighting a lot," didn't quite fit. Staying with the feeling, the
-words moved toward "I'm the only one willing to do the work."
+Someone feels uneasy every Sunday evening. The feeling is a heaviness in the
+stomach. The first words, "I just don't like Mondays," don't quite fit. Staying
+with the heaviness, the words move to "I've said yes to too much," and the
+stomach eases a little.
 
 Finding the words is like trying to remember the last thing on a shopping list.
 You feel your way toward it a little at a time.

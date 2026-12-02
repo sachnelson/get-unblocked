@@ -43,14 +43,11 @@ can talk them into something they later regret.
 **1. Choose something to explore.** Something outside what you usually do, that
 you feel a bit blocked from, and that has something good about it. If nothing
 comes to mind, ask:
-- What do you think is fine to do, but find uncomfortable?
-- What did you enjoy once but don't do any more?
-- What do you see others enjoying but never try?
-- What are you curious about but have never explored?
-- What goes against how you see yourself, that you sort of want to try anyway?
-- What does someone very unlike you do?
-- What went badly the one time you tried it, so you never tried again?
-- What are you drawn to, but also afraid of?
+- What have you called "not for me" without ever really trying it?
+- What would you try if nobody you know would find out?
+- What did you stop doing after one bad experience?
+- What do you admire in someone else and quietly wish you did too?
+- What keeps coming back as "maybe one day"?
 
 **2. Be ready for either answer.**
 - Picture a future where you still don't do it. Trust that you'd choose that
@@ -73,20 +70,20 @@ you do it, pay close attention to what you feel and to what actually happens.
 
 ## Example
 
-Alex wants to be more assertive. She pictures both futures and finds she can
-accept either. Her test: walk straight toward people coming the other way on the
-street, without stepping aside. On the first try she steps aside. She tries
-again and finds people usually just move. She stops after about six goes, and
-chooses not to decide yet how assertive to be from now on.
+Sam has always wanted to sing but says they "can't." Sam pictures both futures,
+never singing and singing freely, and finds both are fine. The test: sing along
+to one song, alone in the car, loud enough to hear themselves. The first time,
+Sam mumbles. On the third drive, Sam sings the chorus properly and notices the
+fear was about being heard, not about singing. Sam stops there and leaves the
+next step for another day.
 
 ## Why explore, not stretch
 
-Earlier versions of this were about stretching your comfort zone by facing a
-fear until it faded. That works whether or not the fear was a good one, so it
-can remove a fence that was there for a reason. A farmer tears down an ugly
-fence and meets the bull behind it. Exploring keeps the fears that help and
-drops the ones that don't, because you stay alert at the fence and don't charge
-through it.
+Pushing through a fear until it fades works whether the fear was a good one or
+not. So it can remove a fear that was protecting you. Exploring is slower, and
+safer: you try a little, pay attention, and keep the fears that turn out to be
+useful. It's like testing ice on a pond: a few careful steps near the edge tell
+you more than a run across the middle.
 
 People also tend to stick with what they know works. This adds some exploring.
 More exploring isn't always better either.

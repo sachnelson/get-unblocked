@@ -61,21 +61,19 @@ thought would lead there.
 
 **3. Make guesses** about that line of thought.
 
-**4. Test the guesses with questions,** not corrections. "So, what do these
-counters in these piles mean to you?" Keep the learner working on the problem
-and trying to understand it.
+**4. Test the guesses with questions,** not corrections. "So, what does this
+number stand for, in your words?" Keep the learner working on the problem and
+trying to understand it.
 
 ## Example
 
-A child is taught division only as equal sharing: 12 apples shared among 4
-friends gives 3 each. Then comes a problem about making gift bags of 4 apples
-from 12: how many bags? The child deals counters into piles one at a time,
-doesn't know when to stop, and answers "Three apples!" Asked "three what?",
-they're stuck.
+A new colleague keeps entering dates the wrong way round in a shared
+spreadsheet. Explaining the rule again doesn't help. Asked "What does 03/04 mean
+to you?", they say "the third of April," which is how dates are written where
+they grew up. The spreadsheet reads it as the fourth of March.
 
-The child is using sharing on a problem that is about taking away groups. A
-teacher who knows how children learn division spots that and asks about the
-piles. One who doesn't corrects the sums.
+The mistake made sense from the inside. Once you see that, the fix is a format
+note on the column, not another reminder.
 
 ## Take care
 
