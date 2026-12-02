@@ -56,7 +56,7 @@ people.
 From a shell:
 
 ```
-claude plugin marketplace add sachnelson/unblock
+claude plugin marketplace add sachnelson/get-unblocked
 claude plugin install get-unblocked@get-unblocked
 ```
 
@@ -64,14 +64,14 @@ That follows `main`. To stay on a commit that has been reviewed, pin the
 marketplace to it when you add it. This needs Claude Code v2.1.324 or later.
 
 ```
-claude plugin marketplace add sachnelson/unblock#d7f236801d7d11591a924842456ae8c22c47b3e9
+claude plugin marketplace add sachnelson/get-unblocked#d7f236801d7d11591a924842456ae8c22c47b3e9
 claude plugin install get-unblocked@get-unblocked
 ```
 
 To try it for one session without installing:
 
 ```
-claude --plugin-dir ./unblock
+claude --plugin-dir ./get-unblocked
 ```
 
 ## Where the methods come from

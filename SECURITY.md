@@ -4,7 +4,7 @@
 
 Please report privately, not in a public issue. Use the **Report a
 vulnerability** button on this repository's **Security** tab:
-https://github.com/sachnelson/unblock/security/advisories/new
+https://github.com/sachnelson/get-unblocked/security/advisories/new
 
 This is a small project maintained by one person. Reports are read and answered
 as soon as possible, with no fixed response time.
@@ -27,5 +27,5 @@ yet. To stay on a commit you have reviewed, pin the marketplace to it when you
 add it (Claude Code v2.1.324 or later):
 
 ```
-claude plugin marketplace add sachnelson/unblock#d7f236801d7d11591a924842456ae8c22c47b3e9
+claude plugin marketplace add sachnelson/get-unblocked#d7f236801d7d11591a924842456ae8c22c47b3e9
 ```
