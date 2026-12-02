@@ -7,8 +7,6 @@ The AI is a thinking partner. You do the thinking. It listens, says back what it
 heard, helps you pick one way to work on the problem, and makes sure you leave
 with one step.
 
-**Status:** draft for review. Not yet submitted anywhere.
-
 ## Start here
 
 Use the `unblock` skill. It asks what's in the way, says it back, and sends you
@@ -70,15 +68,20 @@ claude --plugin-dir ./unblock
 
 ## Where the methods come from
 
-Eleven of the skills are plain-language adaptations of techniques from the CFAR
-Handbook, published on LessWrong. Each skill file names and links its source.
-"Find the words for it" is a shortened version of Focusing, developed by Eugene
-Gendlin.
+The Center for Applied Rationality (CFAR) originated eleven of these methods,
+and their names, such as TAPs, CoZE and Murphyjitsu. The skills are a
+plain-language version of techniques from the CFAR Handbook, published on
+LessWrong. They are not CFAR's text, and CFAR did not make or endorse them. Each
+skill file names and links its source. "Find the words for it" is a shortened
+version of Focusing, developed by Eugene Gendlin.
 
-## Before this goes public
+## Licence
 
-- **Licence.** No licence file is included yet. The right to republish adapted
-  versions of the CFAR Handbook material has not been checked.
+Apache License 2.0. See `LICENSE` and `NOTICE`. The licence covers the wording in
+this repository, not the methods it draws on.
+
+## Known limits
+
 - **Crisis numbers.** They cover the United States only.
 - **Review.** The safety wording has not been reviewed by a mental health
   professional.

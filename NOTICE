@@ -1,0 +1,17 @@
+/unblock
+Copyright 2026 Sacha Nelson
+
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+The licence covers the wording in this repository only. The methods themselves
+come from others and are credited here and in each skill file:
+
+- Eleven of the skills adapt techniques that the Center for Applied Rationality
+  (CFAR) originated, as described in the CFAR Handbook published on LessWrong:
+  https://www.lesswrong.com/s/KAv8z6oJCTxjR8vdR
+  The skills are a plain-language version written for this project, not CFAR's
+  text. CFAR did not make or endorse them. Method names such as Trigger-Action
+  Planning (TAPs), Comfort Zone Exploration (CoZE), Murphyjitsu, Goal Factoring
+  and Aversion Factoring are CFAR's.
+- "Find the words for it" is a shortened version of Focusing, developed by
+  Eugene Gendlin.
