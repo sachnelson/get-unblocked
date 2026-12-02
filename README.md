@@ -1,0 +1,84 @@
+# /unblock
+
+Twelve skills for getting unstuck on an everyday problem: work, a project, a
+decision, a habit, a relationship.
+
+The AI is a thinking partner. You do the thinking. It listens, says back what it
+heard, helps you pick one way to work on the problem, and makes sure you leave
+with one step.
+
+**Status:** draft for review. Not yet submitted anywhere.
+
+## Start here
+
+Use the `unblock` skill. It asks what's in the way, says it back, and sends you
+to one of the other eleven.
+
+## The skills
+
+| Skill | Folder | Use it when |
+|---|---|---|
+| Unblock | `unblock` | You're stuck and don't know which of these you need |
+| Find the words for it | `focusing` | Something feels off and you can't say what |
+| Five-minute pushes | `resolve-cycles` | You're stuck, or don't know where to start |
+| Find what puts you off | `aversion-factoring` | You keep avoiding something worth doing |
+| What is this really for? | `goal-factoring` | You're torn between options, or unsure it's worth it |
+| Try a small, safe test | `comfort-zone-exploration` | You're drawn to something but afraid of it |
+| Set it up so it runs itself | `systemization` | The same chore keeps eating your attention |
+| Build it up in small steps | `shaping` | You punish yourself for slips |
+| When this, then that | `trigger-action-planning` | You keep forgetting what you decided to do |
+| See it from the learner's side | `seeking-pck` | You're explaining something and it isn't landing |
+| Practise the real thing | `turbocharging` | You practise but don't get better at the real thing |
+| Test your plan | `murphyjitsu` | You have a plan and want to know if it will hold |
+
+## The same in every skill
+
+**House rules**
+
+- Plain words, spoken to "you."
+- One question at a time. The AI says back what it heard before moving on.
+- No advice. Ideas are offered as things you can take or leave.
+- Your own problem only. Nothing anyone else said in an /unblock room.
+- You can stop at any time.
+- This is not therapy. If someone is in danger, the skill stops and points to
+  real help. The crisis numbers in the skills are for the United States.
+
+**One ending.** Every session ends with a step card:
+
+- **Step:** one thing you will do.
+- **By when:**
+- **What could stop me:**
+- **Who I'll tell:**
+
+Then one question: "Who could help with this?" The skills do not replace other
+people.
+
+## Install
+
+From a shell, once this repository is reachable by the person installing:
+
+```
+claude plugin marketplace add sachnelson/unblock
+claude plugin install unblock@sachnelson-unblock
+```
+
+To try it for one session without installing:
+
+```
+claude --plugin-dir ./unblock
+```
+
+## Where the methods come from
+
+Eleven of the skills are plain-language adaptations of techniques from the CFAR
+Handbook, published on LessWrong. Each skill file names and links its source.
+"Find the words for it" is a shortened version of Focusing, developed by Eugene
+Gendlin.
+
+## Before this goes public
+
+- **Licence.** No licence file is included yet. The right to republish adapted
+  versions of the CFAR Handbook material has not been checked.
+- **Crisis numbers.** They cover the United States only.
+- **Review.** The safety wording has not been reviewed by a mental health
+  professional.

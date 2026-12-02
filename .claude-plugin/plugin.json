@@ -1,0 +1,9 @@
+{
+  "name": "unblock",
+  "displayName": "/unblock",
+  "version": "0.1.0",
+  "description": "Twelve plain-language skills for getting unstuck on an everyday problem. Find the real problem, pick one way to work on it, and leave with one step and someone to tell.",
+  "author": { "name": "Sacha Nelson" },
+  "homepage": "https://github.com/sachnelson/unblock",
+  "repository": "https://github.com/sachnelson/unblock"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "sachnelson-unblock",
+  "description": "Plain-language skills for getting unstuck on an everyday problem.",
+  "owner": {
+    "name": "Sacha Nelson"
+  },
+  "plugins": [
+    {
+      "name": "unblock",
+      "source": "./"
+    }
+  ]
+}
