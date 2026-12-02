@@ -27,5 +27,5 @@ yet. To stay on a commit you have reviewed, pin the marketplace to it when you
 add it (Claude Code v2.1.324 or later):
 
 ```
-claude plugin marketplace add sachnelson/get-unblocked#d7f236801d7d11591a924842456ae8c22c47b3e9
+claude plugin marketplace add sachnelson/get-unblocked#afbff13cd92ead0b36a8df96a5be3f4647b17ec4
 ```
