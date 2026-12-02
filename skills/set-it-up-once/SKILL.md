@@ -1,5 +1,5 @@
 ---
-name: "systemization"
+name: "set-it-up-once"
 description: "Coach someone to set up part of their life so it runs itself: pick an area that keeps costing attention, find the snags, and design simple fixes. Use when someone keeps dropping chores, feels nagged by things they should do, or relies on willpower."
 ---
 
@@ -53,19 +53,19 @@ snags you for a week, or look through:
 
 **2. Find the snags and think of fixes.**
 - Go through the routine step by step and mark where your attention leaks.
-- For a part you avoid, use `aversion-factoring`.
+- For a part you avoid, use `find-the-hard-part`.
 - Look for the cause, not the symptom. Fix it where it starts.
 - Allow silly or impossible-sounding ideas. Make the best case for each, and
   combine them.
 
 **3. Check it against real life.** Do you actually believe it will work? Ask
-your gut, ask other people, and test the plan with `murphyjitsu` until failing
+your gut, ask other people, and test the plan with `test-the-plan` until failing
 would surprise you. Weigh the effort and any plain-sense objections.
 
 **4. Make a detailed plan.** List every action: changes in how you think,
 changes to your surroundings, "when this, then that" habits
-(`trigger-action-planning`), things to buy, help you need. If the cost puts you
-off, use `goal-factoring`.
+(`tie-it-to-a-cue`), things to buy, help you need. If the cost puts you
+off, use `ask-what-its-for`.
 
 **5. Act.** Do the first step now if you can. If not, set a reminder you can't
 miss. Keep one place for problems and ideas about the set-up.

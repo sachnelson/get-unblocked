@@ -17,17 +17,17 @@ to one of the other eleven.
 | Skill | Folder | Use it when |
 |---|---|---|
 | Unblock | `unblock` | You're stuck and don't know which of these you need |
-| Find the words for it | `focusing` | Something feels off and you can't say what |
-| Five-minute pushes | `resolve-cycles` | You're stuck, or don't know where to start |
-| Find what puts you off | `aversion-factoring` | You keep avoiding something worth doing |
-| What is this really for? | `goal-factoring` | You're torn between options, or unsure it's worth it |
-| Try a small, safe test | `comfort-zone-exploration` | You're drawn to something but afraid of it |
-| Set it up so it runs itself | `systemization` | The same chore keeps eating your attention |
-| Build it up in small steps | `shaping` | You punish yourself for slips |
-| When this, then that | `trigger-action-planning` | You keep forgetting what you decided to do |
-| See it from the learner's side | `seeking-pck` | You're explaining something and it isn't landing |
-| Practise the real thing | `turbocharging` | You practise but don't get better at the real thing |
-| Test your plan | `murphyjitsu` | You have a plan and want to know if it will hold |
+| Find the words for it | `find-the-words` | Something feels off and you can't say what |
+| Five-minute pushes | `push-for-five` | You're stuck, or don't know where to start |
+| Find what puts you off | `find-the-hard-part` | You keep avoiding something worth doing |
+| What is this really for? | `ask-what-its-for` | You're torn between options, or unsure it's worth it |
+| Try a small, safe test | `try-a-small-test` | You're drawn to something but afraid of it |
+| Set it up so it runs itself | `set-it-up-once` | The same chore keeps eating your attention |
+| Build it up in small steps | `build-it-up` | You punish yourself for slips |
+| When this, then that | `tie-it-to-a-cue` | You keep forgetting what you decided to do |
+| See it from the learner's side | `see-the-learners-side` | You're explaining something and it isn't landing |
+| Practise the real thing | `practise-for-real` | You practise but don't get better at the real thing |
+| Test your plan | `test-the-plan` | You have a plan and want to know if it will hold |
 
 ## The same in every skill
 

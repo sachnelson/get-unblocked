@@ -1,5 +1,5 @@
 ---
-name: "trigger-action-planning"
+name: "tie-it-to-a-cue"
 description: "Coach someone to build a habit by tying one small action to something that already happens: 'When this happens, I will do that.' Use when someone wants to build or change a habit, or keeps forgetting what they decided to do."
 ---
 
@@ -68,7 +68,7 @@ Examples:
 - **You notice it, but the action costs too much.** Make the action smaller.
 - **You notice it for two weeks and still never act.** The problem is somewhere
   else: the action you chose, two wants pulling against each other, or a doubt.
-  Use a different skill, such as `goal-factoring`.
+  Use a different skill, such as `ask-what-its-for`.
 
 ## Tips
 

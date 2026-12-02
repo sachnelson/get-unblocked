@@ -1,5 +1,5 @@
 ---
-name: "resolve-cycles"
+name: "push-for-five"
 description: "Coach someone through five-minute pushes on a stuck problem: try to solve it outright, then list five-minute next actions, then do the best one. Use when someone is stuck, keeps putting something off, or doesn't know where to start."
 ---
 
@@ -88,7 +88,7 @@ A starting set:
 
 **Working through doubts**
 - Other ways to reach the same end; obstacles I know or suspect.
-- I reached the goal and it went badly. Why? (`murphyjitsu`)
+- I reached the goal and it went badly. Why? (`test-the-plan`)
 - One push of a button reaches the goal. Do I hesitate? Why?
 - What's bad about getting better at this? What's good about things as they are?
 - Five minutes sitting with the unpleasant present: could I live with it
@@ -100,7 +100,7 @@ A starting set:
 - The smaller skills this needs, and how to get them.
 - Pick a time I handled this badly and rewrite it.
 - Five to ten "when this happens, I will do that" plans
-  (`trigger-action-planning`).
+  (`tie-it-to-a-cue`).
 
 **Shortcuts**
 - Why this old habit once helped and isn't needed now.

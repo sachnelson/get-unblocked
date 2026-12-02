@@ -1,5 +1,5 @@
 ---
-name: "aversion-factoring"
+name: "find-the-hard-part"
 description: "Coach someone to find what puts them off something worth doing: break it into parts, find the specific unpleasant ones, and fix each. Use when someone keeps avoiding something, or finds it unpleasant and doesn't know why."
 ---
 
@@ -56,7 +56,7 @@ that is probably worth doing.
 **2. Check why you want it.**
 - List what's good about it: what makes it appealing or useful.
 - Ask whether something easier would get you the same good things (the
-  `goal-factoring` skill).
+  `ask-what-its-for` skill).
 - If it serves what you want but doesn't feel rewarding in the moment, look at
   whether it really leads there, or find a way to feel the link.
 

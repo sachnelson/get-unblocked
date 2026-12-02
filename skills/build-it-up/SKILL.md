@@ -1,5 +1,5 @@
 ---
-name: "shaping"
+name: "build-it-up"
 description: "Coach someone to build a behaviour in small rewarded steps, and to check whether a gut reaction matches what something really does for them. Use when someone punishes themselves for slips, counts partial progress as failure, or doubts their gut."
 ---
 
@@ -97,7 +97,7 @@ When you lean on a gut judgment, ask:
 
 - Small, steady rewards add up.
 - Tiny habits: make the behaviour very small, give it a clear starting cue, and
-  celebrate each time you do it. To set the cue, use `trigger-action-planning`.
+  celebrate each time you do it. To set the cue, use `tie-it-to-a-cue`.
 
 ## How every session ends
 

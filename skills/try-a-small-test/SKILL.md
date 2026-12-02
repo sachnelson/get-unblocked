@@ -1,5 +1,5 @@
 ---
-name: "comfort-zone-exploration"
+name: "try-a-small-test"
 description: "Coach someone to try a small, safe test of something just outside their comfort zone, then compare what they felt with what they expected. Use when someone is drawn to something but afraid of it, or unsure whether a hesitation protects them or holds them back."
 ---
 
@@ -60,7 +60,7 @@ comes to mind, ask:
 - Both futures must feel comfortable and possible. If they don't, stop here.
 
 **3. Design a test:** a small, safe way to try it. Check with your gut: does it
-feel dangerous? If the fear needs looking at first, use `aversion-factoring`.
+feel dangerous? If the fear needs looking at first, use `find-the-hard-part`.
 
 **4. Try it.** Check whether it needs other people or a particular place. While
 you do it, pay close attention to what you feel and to what actually happens.

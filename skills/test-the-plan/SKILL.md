@@ -1,5 +1,5 @@
 ---
-name: "murphyjitsu"
+name: "test-the-plan"
 description: "Test a plan before relying on it: imagine it has already failed, tell the most likely story of why, add one fix, and repeat until failure would be a surprise. Use when someone has a plan and wants to know if it will hold."
 ---
 

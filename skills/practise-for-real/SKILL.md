@@ -1,5 +1,5 @@
 ---
-name: "turbocharging"
+name: "practise-for-real"
 description: "Coach someone to check that their practice trains the real skill: compare what sets them off and what they do in practice with the real situation, and adjust. Use when someone practises but doesn't get better at the real thing."
 ---
 

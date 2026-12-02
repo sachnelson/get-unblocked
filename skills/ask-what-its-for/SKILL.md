@@ -1,5 +1,5 @@
 ---
-name: "goal-factoring"
+name: "ask-what-its-for"
 description: "Work out what an action is really for, then look for better ways to get it. Use when someone is torn between options, unsure something is worth its cost, doing something without knowing why, or about to plan a project."
 ---
 
@@ -74,7 +74,7 @@ serve each of those.
 **5. Check it against real life.**
 
 - Picture yourself living the new plan. Are you content? Is any want left out?
-- Test the plan (the `murphyjitsu` skill, or the short version below). Will you
+- Test the plan (the `test-the-plan` skill, or the short version below). Will you
   really follow it? Which parts feel unpleasant, like a chore, or hard to get
   going on? What would you change to make it more likely to work?
 

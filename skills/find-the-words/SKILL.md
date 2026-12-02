@@ -1,5 +1,5 @@
 ---
-name: "focusing"
+name: "find-the-words"
 description: "Coach someone to find the words for a feeling they can't yet name: notice it in the body, try words against it, and stop when the words fit. Use when someone feels something is off but can't say what."
 ---
 

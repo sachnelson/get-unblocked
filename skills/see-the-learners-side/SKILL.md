@@ -1,5 +1,5 @@
 ---
-name: "seeking-pck"
+name: "see-the-learners-side"
 description: "Coach someone to see a topic from the learner's side: ask what it's like for them, guess the thinking behind each mistake, and test the guess with questions. Use when someone is teaching, explaining, or stuck on the same mistake while learning."
 ---
 

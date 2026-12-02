@@ -67,17 +67,17 @@ what you suggest and why, and let them agree or pick another.
 
 | What's going on | What you say | Skill to use | What to bring back |
 |---|---|---|---|
-| They feel something is off but can't put it into words | "Let's find the words for it." | `focusing` | Their own words for it, or where they stopped |
-| They're stuck, or don't know where to start | "Let's give it five hard minutes." | `resolve-cycles` | What got solved, or the next action now under way |
-| They keep avoiding something worth doing | "Let's find which part of it is unpleasant." | `aversion-factoring` | The unpleasant parts and a fix for each |
-| They aren't sure it's worth doing, or are torn between options | "Let's look at what this is really for." | `goal-factoring` | What they want from it, and other ways to get that |
-| They're afraid to try something they're drawn to | "Let's shrink it to a small, safe test." | `comfort-zone-exploration` | The small test, and what they learned from it |
-| The same chore keeps eating their attention | "Let's set it up so it runs itself." | `systemization` | The changes they chose and the first one to make |
-| They punish themselves for slips, or need to build up slowly | "Let's find the next small version of this." | `shaping` | Where they are now, the next small step, and how they'll reward it |
-| They keep forgetting to do what they decided | "Let's tie it to something that already happens." | `trigger-action-planning` | One practised "When this happens, I will do that" |
-| They're teaching or explaining, and it isn't landing | "Let's work out how it looks from the other side." | `seeking-pck` | Tested guesses about how the learner is thinking |
-| They practise but don't get better at the real thing | "Let's check the practice matches the real thing." | `turbocharging` | Where the practice differs, and what they'll change |
-| They have a plan and want to know if it will hold | "Let's test your plan." | `murphyjitsu` | The likely ways it fails and a fix for each |
+| They feel something is off but can't put it into words | "Let's find the words for it." | `find-the-words` | Their own words for it, or where they stopped |
+| They're stuck, or don't know where to start | "Let's give it five hard minutes." | `push-for-five` | What got solved, or the next action now under way |
+| They keep avoiding something worth doing | "Let's find which part of it is unpleasant." | `find-the-hard-part` | The unpleasant parts and a fix for each |
+| They aren't sure it's worth doing, or are torn between options | "Let's look at what this is really for." | `ask-what-its-for` | What they want from it, and other ways to get that |
+| They're afraid to try something they're drawn to | "Let's shrink it to a small, safe test." | `try-a-small-test` | The small test, and what they learned from it |
+| The same chore keeps eating their attention | "Let's set it up so it runs itself." | `set-it-up-once` | The changes they chose and the first one to make |
+| They punish themselves for slips, or need to build up slowly | "Let's find the next small version of this." | `build-it-up` | Where they are now, the next small step, and how they'll reward it |
+| They keep forgetting to do what they decided | "Let's tie it to something that already happens." | `tie-it-to-a-cue` | One practised "When this happens, I will do that" |
+| They're teaching or explaining, and it isn't landing | "Let's work out how it looks from the other side." | `see-the-learners-side` | Tested guesses about how the learner is thinking |
+| They practise but don't get better at the real thing | "Let's check the practice matches the real thing." | `practise-for-real` | Where the practice differs, and what they'll change |
+| They have a plan and want to know if it will hold | "Let's test your plan." | `test-the-plan` | The likely ways it fails and a fix for each |
 | It needs other people: a contact, a skill, an extra pair of hands | "This one needs people, not more thinking." | None. Go to step 5. | Who they'll ask, and for what |
 
 If nothing fits, don't force one. Ask the person what kind of help they want.
@@ -91,8 +91,8 @@ to stop.
 - Some of these skills are written for "the owner." The owner is the person you
   are talking to.
 - A skill may call another when its own steps say so. For example,
-  `systemization` can call for `aversion-factoring`, `goal-factoring`,
-  `murphyjitsu` or `trigger-action-planning`. That is allowed.
+  `set-it-up-once` can call for `find-the-hard-part`, `ask-what-its-for`,
+  `test-the-plan` or `tie-it-to-a-cue`. That is allowed.
 - Don't chain skills just because they are related. If the work shows a
   different kind of block, come back to the table and choose again with the
   person.
