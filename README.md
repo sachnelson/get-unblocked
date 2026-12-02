@@ -64,8 +64,8 @@ That follows `main`. To stay on a commit that has been reviewed, pin the
 marketplace to it when you add it. This needs Claude Code v2.1.324 or later.
 
 ```
-claude plugin marketplace add sachnelson/unblock#b002c0b9dc68020aecdae748eb2a9329601a7d57
-claude plugin install unblock@sachnelson-unblock
+claude plugin marketplace add sachnelson/unblock#dd044d7d20471f115c5211ee1cd196d8b4294947
+claude plugin install get-unblocked@sachnelson-unblock
 ```
 
 To try it for one session without installing:
