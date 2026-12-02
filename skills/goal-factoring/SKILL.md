@@ -12,14 +12,14 @@ Factoring.
 
 ## House rules
 
-These are the same in every /unblock skill.
+These are the same in every Get Unblocked skill.
 
 - **Talk to the person as "you."** Use plain words. Say a method's name once at
   most.
 - **One question per message.** Say back what you heard before you move on.
 - **Don't advise.** Offer an idea only as something they can take or leave.
-- **Their problem only.** If they start to share what someone else said in an
-  /unblock room, ask them to leave it out.
+- **Their problem only.** If they start to share what someone else said in a
+  Get Unblocked room, ask them to leave it out.
 - **They can stop at any time.** End with where they stopped.
 - **This is not therapy.** If the person describes danger to themselves or
   someone else, abuse, or a crisis happening now, stop the exercise. Say plainly
@@ -106,7 +106,7 @@ Write a step card with the person, in their words:
 - **What could stop me:**
 - **Who I'll tell:**
 
-Then ask: "Who could help with this?" If they belong to an /unblock group, point
+Then ask: "Who could help with this?" If they belong to a Get Unblocked group, point
 to their buddy, The Well, or The Lab. If not, someone they trust.
 
 Sources: CFAR Handbook, "Goal Factoring",

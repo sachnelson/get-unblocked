@@ -36,7 +36,7 @@ to one of the other eleven.
 - Plain words, spoken to "you."
 - One question at a time. The AI says back what it heard before moving on.
 - No advice. Ideas are offered as things you can take or leave.
-- Your own problem only. Nothing anyone else said in an /unblock room.
+- Your own problem only. Nothing anyone else said in a Get Unblocked room.
 - You can stop at any time.
 - This is not therapy. If someone is in danger, the skill stops and points to
   real help. The crisis numbers in the skills are for the United States.
@@ -57,7 +57,7 @@ From a shell:
 
 ```
 claude plugin marketplace add sachnelson/unblock
-claude plugin install get-unblocked@sachnelson-unblock
+claude plugin install get-unblocked@get-unblocked
 ```
 
 That follows `main`. To stay on a commit that has been reviewed, pin the
